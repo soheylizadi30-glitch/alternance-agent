@@ -1,0 +1,24 @@
+﻿headline: "Licence en Informatique | Alternance Développeur Full Stack"
+summary: "Texte de présentation fictif adapté à l'offre visée."
+
+experience:
+  - title: "Développeur web junior"
+    company: "Entreprise Exemple"
+    place: "Lyon, France"
+    period: "Janvier 2024 - Juin 2024"
+    bullets:
+      - "Intégration de pages web responsives"
+
+projects:
+  - "Projet exemple : site vitrine fictif (HTML, CSS)"
+
+other_experience:
+  - "Emploi étudiant exemple (2023 - 2024)"
+
+education:
+  - title: "Licence en Informatique"
+    where: "Université Exemple"
+    date: "2024"
+
+skills: ["HTML", "CSS", "Python", "Git"]
+languages: "Français (natif) · Anglais (B2)"

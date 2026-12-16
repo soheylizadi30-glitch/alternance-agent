@@ -1,0 +1,21 @@
+﻿identity:
+  name: "Alex Martin"
+  city: "Lyon"
+  phone: "00 00 00 00 00"
+  email: "alex.martin@example.com"
+  github: "https://github.com/example-user"
+  linkedin: "https://www.linkedin.com/in/example-user"
+  portfolio: ""
+
+experience:
+  - title: "Développeur web junior"
+    company: "Entreprise Exemple"
+    place: "Lyon, France"
+    period: "Janvier 2024 - Juin 2024"
+    bullets:
+      - "Intégration de pages web responsives"
+
+projects:
+  - name: "Projet exemple"
+    description: "Site vitrine fictif"
+    tech: ["HTML", "CSS"]
